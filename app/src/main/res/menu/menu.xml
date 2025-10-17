@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menu resource for navigation in MainActivity and CalculatorActivity -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Menu item to launch CalculatorActivity -->
+    <item
+        android:id="@+id/basicCalMenu"
+        android:title="Basic Calculator" />
+    <!-- Menu item to launch BaseCalculatorActivity -->
+    <item
+        android:id="@+id/baseNumberMenu"
+        android:title="Base Converter" />
+    <!-- Menu item to launch UnitConverterActivity -->
+    <item
+        android:id="@+id/converterMenu"
+        android:title="Unit Converter" />
+    <!-- Menu item to launch MainActivity -->
+</menu>

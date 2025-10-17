@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PracticalExam</string>
+    <string name="conversion_type_prompt">Select conversion type</string>
+    <string name="from_unit_prompt">Select from unit</string>
+    <string name="to_unit_prompt">Select to unit</string>
+    <string name="base_prompt">Select number base</string>
+
+</resources>
